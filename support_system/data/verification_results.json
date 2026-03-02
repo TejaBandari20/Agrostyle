@@ -1,0 +1,20 @@
+[
+    {
+        "id": "TKT-001",
+        "summary": "Customer cannot access account due to 500 error.",
+        "urgency": "Critical",
+        "draft": "Dear Alice, we are fixing the 500 error."
+    },
+    {
+        "id": "TKT-002",
+        "summary": "Customer is questioning a $29.99 charge.",
+        "urgency": "Medium",
+        "draft": "Hello Bob, the charge is for Pro plan."
+    },
+    {
+        "id": "TKT-003",
+        "summary": "Customer requested a dark mode feature.",
+        "urgency": "Low",
+        "draft": "Hi Charlie, we've added dark mode to our list."
+    }
+]

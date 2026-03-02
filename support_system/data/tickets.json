@@ -1,0 +1,20 @@
+[
+    {
+        "id": "TKT-001",
+        "customer": "Alice Smith",
+        "subject": "Cannot access my account",
+        "content": "Hi support, I've been trying to log in to my account for the last two hours but I keep getting a '500 Internal Server Error'. I have an urgent deadline and need to access my files immediately. Please help!"
+    },
+    {
+        "id": "TKT-002",
+        "customer": "Bob Jones",
+        "subject": "Question about billing",
+        "content": "Hello, I noticed a charge on my credit card that I don't recognize. It says 'Agrostyle Pro' for $29.99. I thought I was on the free plan. Can you please clarify what this charge is for?"
+    },
+    {
+        "id": "TKT-003",
+        "customer": "Charlie Brown",
+        "subject": "Feature request: Dark mode",
+        "content": "I love using your app, but I do most of my work late at night and a dark mode would be really helpful for my eyes. Is this something you are planning to add soon?"
+    }
+]
